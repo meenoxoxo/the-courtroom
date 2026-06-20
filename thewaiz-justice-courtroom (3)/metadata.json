@@ -1,0 +1,6 @@
+{
+  "name": "Thewaiz Justice Courtroom",
+  "description": "The official Bubblegum & Ice King Courtroom for vintage, whimsical, and colorful digital law defense, bespoke character avatars, and custom interactive case desks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
